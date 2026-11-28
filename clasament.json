@@ -1,12 +1,12 @@
 {
-  "generat": "2026-11-28T17:35:13.801Z",
+  "generat": "2026-11-28T18:05:14.274Z",
   "sursa": "Curierul Xel'Naga",
   "creditSC2Pulse": "https://sc2pulse.nephest.com/sc2",
   "regi": [
     {
       "loc": 1,
       "nume": "z3ratul_",
-      "credite": 62810,
+      "credite": 63110,
       "titlu": "Regele Regilor"
     },
     {
@@ -26,7 +26,7 @@
     {
       "loc": 1,
       "nume": "z3ratul_",
-      "credite": 62810
+      "credite": 63110
     },
     {
       "loc": 2,
@@ -169,7 +169,7 @@
   ],
   "statistici": {
     "membri": 20,
-    "inCirculatie": 128748,
+    "inCirculatie": 129048,
     "conturiLegate": 1,
     "piloti": 20
   }
