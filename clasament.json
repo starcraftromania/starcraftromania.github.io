@@ -1,5 +1,5 @@
 {
-  "generat": "2026-11-27T22:45:13.653Z",
+  "generat": "2026-11-28T17:35:13.801Z",
   "sursa": "Curierul Xel'Naga",
   "creditSC2Pulse": "https://sc2pulse.nephest.com/sc2",
   "regi": [
@@ -101,17 +101,17 @@
     },
     {
       "loc": 4,
+      "nume": "idk123idk123dasa",
+      "victorii": 3
+    },
+    {
+      "loc": 5,
       "nume": "fluxveins89",
       "victorii": 2
     },
     {
-      "loc": 5,
-      "nume": "Akashi",
-      "victorii": 2
-    },
-    {
       "loc": 6,
-      "nume": "idk123idk123dasa",
+      "nume": "Akashi",
       "victorii": 2
     }
   ],
@@ -169,7 +169,7 @@
   ],
   "statistici": {
     "membri": 20,
-    "inCirculatie": 128723,
+    "inCirculatie": 128748,
     "conturiLegate": 1,
     "piloti": 20
   }
