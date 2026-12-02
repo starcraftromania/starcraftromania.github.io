@@ -1,5 +1,5 @@
 {
-  "generat": "2026-11-30T20:25:16.608Z",
+  "generat": "2026-12-02T03:05:18.231Z",
   "sursa": "Curierul Xel'Naga",
   "creditSC2Pulse": "https://sc2pulse.nephest.com/sc2",
   "regi": [
@@ -168,9 +168,9 @@
     }
   ],
   "statistici": {
-    "membri": 20,
-    "inCirculatie": 129650,
+    "membri": 21,
+    "inCirculatie": 129700,
     "conturiLegate": 1,
-    "piloti": 20
+    "piloti": 21
   }
 }
