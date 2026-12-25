@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-24T21:32:27.796Z",
+  "generat": "2026-12-25T01:42:27.996Z",
   "sursa": "Curierul Xel'Naga",
   "creditSC2Pulse": "https://sc2pulse.nephest.com/sc2",
   "regi": [
@@ -113,6 +113,11 @@
       "loc": 6,
       "nume": "Akashi",
       "victorii": 2
+    },
+    {
+      "loc": 7,
+      "nume": "FeeLCooL",
+      "victorii": 1
     }
   ],
   "voce": [
@@ -168,9 +173,9 @@
     }
   ],
   "statistici": {
-    "membri": 21,
-    "inCirculatie": 140518,
+    "membri": 22,
+    "inCirculatie": 140593,
     "conturiLegate": 1,
-    "piloti": 21
+    "piloti": 22
   }
 }
