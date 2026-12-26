@@ -1,5 +1,5 @@
 {
-  "generat": "2026-12-25T02:22:28.456Z",
+  "generat": "2026-12-26T00:48:33.614Z",
   "sursa": "Curierul Xel'Naga",
   "creditSC2Pulse": "https://sc2pulse.nephest.com/sc2",
   "regi": [
@@ -18,7 +18,7 @@
     {
       "loc": 3,
       "nume": "Aatom",
-      "credite": 20050,
+      "credite": 20350,
       "titlu": "Boierul de Vespene"
     }
   ],
@@ -36,7 +36,7 @@
     {
       "loc": 3,
       "nume": "Aatom",
-      "credite": 20050
+      "credite": 20350
     },
     {
       "loc": 4,
@@ -174,7 +174,7 @@
   ],
   "statistici": {
     "membri": 22,
-    "inCirculatie": 140643,
+    "inCirculatie": 140943,
     "conturiLegate": 1,
     "piloti": 22
   }
